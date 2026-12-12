@@ -4,8 +4,8 @@
  "title": "Recent Updates",
  "period_from": "2026-11-23",
  "period_to": "2026-11-29",
- "published_at": "2026-12-12T17:53:23Z",
- "intro": "Public repository activity from November 23 to November 29, 2026.",
+ "published_at": "2026-12-12T18:13:11Z",
+ "intro": "Public repository and changelog activity from November 23 to November 29, 2026.",
  "updated_at": "2026-11-29",
  "projects": [
   {
@@ -687,6 +687,85 @@
       {
        "label": "c6d8355",
        "url": "https://github.com/ReedBTC/localbitcoiners/commit/c6d83550b72e5b425d9b5fdbb483aaf0c5433cac"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v4vmusic",
+   "name": "V4V Music",
+   "accent": "#e8735a",
+   "kind": "changelog",
+   "repo": null,
+   "site": "https://v4vmusic.com",
+   "links": [
+    {
+     "label": "v4vmusic.com",
+     "url": "https://v4vmusic.com"
+    },
+    {
+     "label": "Changelog",
+     "url": "https://v4vmusic.com/pages/changes"
+    }
+   ],
+   "last_activity": "2026-10-31",
+   "tagline": "Web player for Value4Value music in RSS feeds.",
+   "blurb": "A web player for Value4Value music published in RSS feeds, with search, playlists, publisher pages, a podroll explorer and boosts over Lightning. It is closed source; its developer keeps a public deployment changelog, which is the source for these updates.",
+   "maintainers": [
+    {
+     "name": "Sir Libre",
+     "npub": "npub15z2javq62eh2xpms7yew0uzqsk4dr7t3q3dq4903uuxdyw2ca3kstx6q95",
+     "picture": "https://cdn.kolomona.com/media/images/profiles/sunflower-small.jpg"
+    }
+   ],
+   "highlights": []
+  },
+  {
+   "id": "podmonster",
+   "name": "Pod Monster",
+   "accent": "#9bd45b",
+   "kind": "changelog",
+   "repo": null,
+   "site": "https://podmonster.app",
+   "links": [
+    {
+     "label": "podmonster.app",
+     "url": "https://podmonster.app"
+    },
+    {
+     "label": "Changelog",
+     "url": "https://podmonster.app/changelog"
+    },
+    {
+     "label": "iPhone beta waitlist",
+     "url": "https://podmonster.app/#join"
+    }
+   ],
+   "last_activity": "2026-11-26",
+   "tagline": "iPhone podcast app that aims to read every Podcasting 2.0 tag.",
+   "blurb": "An iPhone podcast app built on Podcast Index data, with the stated goal of showing everything a feed carries: chapters, transcripts, soundbites, people, live streams and value tags. It is in a waitlist beta through TestFlight, with web and Android planned. It is closed source; its public changelog records changes to the site and to the pages that explain how the app works, which is the source for these updates.",
+   "maintainers": [
+    {
+     "name": "Pod Monster LLC"
+    }
+   ],
+   "highlights": [
+    {
+     "text": "Sending chat messages is coming: users accept chat rules first, can report a single message, and reports are now reviewed within 24 hours instead of 72.",
+     "links": [
+      {
+       "label": "Nov 26",
+       "url": "https://podmonster.app/changelog"
+      }
+     ]
+    },
+    {
+     "text": "YouTube videos listed by an episode or live stream play in the episode's Video section; the privacy policy now names YouTube.",
+     "links": [
+      {
+       "label": "Nov 26",
+       "url": "https://podmonster.app/changelog"
       }
      ]
     }

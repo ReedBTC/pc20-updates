@@ -6,33 +6,33 @@
    "id": "2026-12-14",
    "period_from": "2026-12-07",
    "period_to": "2026-12-13",
-   "projects": 7,
-   "updates": 30,
-   "active_projects": 7
+   "projects": 9,
+   "updates": 33,
+   "active_projects": 8
   },
   {
    "id": "2026-12-07",
    "period_from": "2026-11-30",
    "period_to": "2026-12-06",
-   "projects": 7,
-   "updates": 25,
-   "active_projects": 6
+   "projects": 9,
+   "updates": 34,
+   "active_projects": 8
   },
   {
    "id": "2026-11-30",
    "period_from": "2026-11-23",
    "period_to": "2026-11-29",
-   "projects": 7,
-   "updates": 32,
-   "active_projects": 7
+   "projects": 9,
+   "updates": 34,
+   "active_projects": 8
   },
   {
    "id": "2026-11-23",
    "period_from": "2026-11-16",
    "period_to": "2026-11-22",
-   "projects": 7,
-   "updates": 25,
-   "active_projects": 6
+   "projects": 9,
+   "updates": 29,
+   "active_projects": 7
   }
  ]
 }

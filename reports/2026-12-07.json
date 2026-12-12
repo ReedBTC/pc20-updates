@@ -4,8 +4,8 @@
  "title": "Recent Updates",
  "period_from": "2026-11-30",
  "period_to": "2026-12-06",
- "published_at": "2026-12-12T17:53:24Z",
- "intro": "Public repository activity from November 30 to December 6, 2026.",
+ "published_at": "2026-12-12T18:13:11Z",
+ "intro": "Public repository and changelog activity from November 30 to December 6, 2026.",
  "updated_at": "2026-12-06",
  "projects": [
   {
@@ -567,6 +567,161 @@
       {
        "label": "21cfbc8",
        "url": "https://github.com/ReedBTC/localbitcoiners/commit/21cfbc8714105ccc9dd51984c044121dfabbadd2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v4vmusic",
+   "name": "V4V Music",
+   "accent": "#e8735a",
+   "kind": "changelog",
+   "repo": null,
+   "site": "https://v4vmusic.com",
+   "links": [
+    {
+     "label": "v4vmusic.com",
+     "url": "https://v4vmusic.com"
+    },
+    {
+     "label": "Changelog",
+     "url": "https://v4vmusic.com/pages/changes"
+    }
+   ],
+   "last_activity": "2026-12-05",
+   "tagline": "Web player for Value4Value music in RSS feeds.",
+   "blurb": "A web player for Value4Value music published in RSS feeds, with search, playlists, publisher pages, a podroll explorer and boosts over Lightning. It is closed source; its developer keeps a public deployment changelog, which is the source for these updates.",
+   "maintainers": [
+    {
+     "name": "Sir Libre",
+     "npub": "npub15z2javq62eh2xpms7yew0uzqsk4dr7t3q3dq4903uuxdyw2ca3kstx6q95",
+     "picture": "https://cdn.kolomona.com/media/images/profiles/sunflower-small.jpg"
+    }
+   ],
+   "highlights": [
+    {
+     "text": "Automated AI music detection: newly imported songs are scored and tagged ai-gen or ai-uncertain, with admin controls to force a scan.",
+     "links": [
+      {
+       "label": "v0.18.0",
+       "url": "https://v4vmusic.com/pages/changes"
+      }
+     ]
+    },
+    {
+     "text": "Tags now attach only to songs, and any tag can require approval or be limited to staff; the spam tag requires approval to apply.",
+     "links": [
+      {
+       "label": "v0.18.0",
+       "url": "https://v4vmusic.com/pages/changes"
+      },
+      {
+       "label": "v0.18.1",
+       "url": "https://v4vmusic.com/pages/changes"
+      }
+     ]
+    },
+    {
+     "text": "A moderation queue holds tag changes that need review, and moderators now have limited access to the admin dashboard.",
+     "links": [
+      {
+       "label": "v0.18.1",
+       "url": "https://v4vmusic.com/pages/changes"
+      },
+      {
+       "label": "v0.18.2",
+       "url": "https://v4vmusic.com/pages/changes"
+      }
+     ]
+    },
+    {
+     "text": "Playback starts as soon as a song can play, without waiting for the offline copy to save, and home carousels load smaller cover art.",
+     "links": [
+      {
+       "label": "v0.18.3",
+       "url": "https://v4vmusic.com/pages/changes"
+      },
+      {
+       "label": "v0.18.4",
+       "url": "https://v4vmusic.com/pages/changes"
+      }
+     ]
+    },
+    {
+     "text": "Security: failed logins are throttled, API key checks were corrected and admin-only actions require an authorized session.",
+     "links": [
+      {
+       "label": "v0.18.3",
+       "url": "https://v4vmusic.com/pages/changes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "podmonster",
+   "name": "Pod Monster",
+   "accent": "#9bd45b",
+   "kind": "changelog",
+   "repo": null,
+   "site": "https://podmonster.app",
+   "links": [
+    {
+     "label": "podmonster.app",
+     "url": "https://podmonster.app"
+    },
+    {
+     "label": "Changelog",
+     "url": "https://podmonster.app/changelog"
+    },
+    {
+     "label": "iPhone beta waitlist",
+     "url": "https://podmonster.app/#join"
+    }
+   ],
+   "last_activity": "2026-12-04",
+   "tagline": "iPhone podcast app that aims to read every Podcasting 2.0 tag.",
+   "blurb": "An iPhone podcast app built on Podcast Index data, with the stated goal of showing everything a feed carries: chapters, transcripts, soundbites, people, live streams and value tags. It is in a waitlist beta through TestFlight, with web and Android planned. It is closed source; its public changelog records changes to the site and to the pages that explain how the app works, which is the source for these updates.",
+   "maintainers": [
+    {
+     "name": "Pod Monster LLC"
+    }
+   ],
+   "highlights": [
+    {
+     "text": "Read-only Nostr chat rooms are coming: when a podcast names a Nostr room, the app will show it through the relay the podcast names.",
+     "links": [
+      {
+       "label": "Dec 3",
+       "url": "https://podmonster.app/changelog"
+      }
+     ]
+    },
+    {
+     "text": "Lists and recommended shows are coming, including lists that gather episodes or shows from other feeds.",
+     "links": [
+      {
+       "label": "Dec 2",
+       "url": "https://podmonster.app/changelog"
+      }
+     ]
+    },
+    {
+     "text": "A boost during a song from another feed now carries the song and feed identifiers to every recipient, including the show's own.",
+     "links": [
+      {
+       "label": "Dec 2",
+       "url": "https://podmonster.app/changelog"
+      }
+     ]
+    },
+    {
+     "text": "Blocked chat nicknames and Nostr accounts are kept in iCloud, so a block applies on every device.",
+     "links": [
+      {
+       "label": "Dec 4",
+       "url": "https://podmonster.app/changelog"
       }
      ]
     }
