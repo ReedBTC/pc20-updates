@@ -1,13 +1,12 @@
 # Podcasting 2.0 Open Source / Public Software Updates: Data
 
-This repository holds the weekly report data behind the Podcasting 2.0 Open Source / Public Software Updates page on OnlyBoosts. Each report summarizes one week of public activity for a set of Podcasting 2.0 apps, built from their public repositories and, for closed-source apps, their public changelogs.
+This repository holds the data behind the Podcasting 2.0 Open Source / Public Software Updates page on OnlyBoosts. It lists recent public changes to a set of Podcasting 2.0 apps, built from their public repositories and, for closed-source apps, their public changelogs.
 
 ## Layout
 
-- `index.json` lists every report, newest first, with its period and update counts.
-- `reports/<id>.json` is one week's report. The id is the Monday after the week it covers; a week runs Monday 00:00 to Sunday 23:59:59 UTC. For example, `2026-12-14` covers December 7 to December 13, 2026.
+`latest.json` holds the five latest updates to each app, each with its date, plus each app's description, links and maintainers. It is replaced whole on each update. The format is schema 2, documented in the OnlyBoosts repository at `docs/pc20-dev.md`.
 
-A correction overwrites the report under the same id. The format is schema 1, documented in the OnlyBoosts repository at `docs/pc20-dev.md`.
+The weekly reports this repository held at first (`index.json` and `reports/`) were retired on 2026-12-12 and remain in its history.
 
 ## Sources
 
