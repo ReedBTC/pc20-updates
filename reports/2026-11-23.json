@@ -4,7 +4,7 @@
  "title": "Recent Updates",
  "period_from": "2026-11-16",
  "period_to": "2026-11-22",
- "published_at": "2026-12-12T18:13:10Z",
+ "published_at": "2026-12-12T19:14:58Z",
  "intro": "Public repository and changelog activity from November 16 to November 22, 2026.",
  "updated_at": "2026-11-22",
  "projects": [
@@ -639,7 +639,9 @@
    "blurb": "An iPhone podcast app built on Podcast Index data, with the stated goal of showing everything a feed carries: chapters, transcripts, soundbites, people, live streams and value tags. It is in a waitlist beta through TestFlight, with web and Android planned. It is closed source; its public changelog records changes to the site and to the pages that explain how the app works, which is the source for these updates.",
    "maintainers": [
     {
-     "name": "Pod Monster LLC"
+     "name": "Adam Drago",
+     "show": "9e21636f-215c-556c-adc4-5afedb8cbf49",
+     "picture": "https://drago.fm/pod-monster-cast/media/people/fd0172f98d9a7db4-adam-drago.jpg"
     }
    ],
    "highlights": [
@@ -680,6 +682,72 @@
      ]
     }
    ]
+  },
+  {
+   "id": "pc20nostr",
+   "name": "PC20-Nostr",
+   "accent": "#d97ad0",
+   "kind": "open",
+   "repo": "https://github.com/ChadFarrow/PC20-Nostr",
+   "site": null,
+   "links": [
+    {
+     "label": "Source",
+     "url": "https://github.com/ChadFarrow/PC20-Nostr"
+    }
+   ],
+   "last_activity": "2026-11-17",
+   "tagline": "Podcasting 2.0 code recipes and draft specs for Nostr.",
+   "blurb": "Working Podcasting 2.0 code taken from live apps such as Music Side Project, BoostMeBitch and StableKraft, packaged as recipes that a developer or a coding agent can drop into another app: a feed parser, a Podcast Index client, Lightning payments, boostagrams and more. It also holds two draft specs for carrying Podcasting 2.0 data over Nostr.",
+   "maintainers": [
+    {
+     "name": "ChadF",
+     "npub": "npub177fz5zkm87jdmf0we2nz7mm7uc2e7l64uzqrv6rvdrsg8qkrg7yqx0aaq7",
+     "picture": "https://podtards.com/5f9cbc7c25c4d1df2734e61678d5421964a20e92e136d49a56a695e30554cab9",
+     "github": "https://github.com/ChadFarrow"
+    }
+   ],
+   "highlights": [
+    {
+     "text": "A survey of how eight of Chad's apps structure boost messages, with a proposed shared format that names what was paid, then where it was found.",
+     "links": [
+      {
+       "label": "1951d1e",
+       "url": "https://github.com/ChadFarrow/PC20-Nostr/commit/1951d1e0462ffb1ef284ad527bf5ac5f8a39acd8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pc20wiki",
+   "name": "PC20 Wiki",
+   "accent": "#c8b27d",
+   "kind": "open",
+   "repo": "https://github.com/ChadFarrow/pc20-wiki",
+   "site": "https://pc20-wiki.vercel.app",
+   "links": [
+    {
+     "label": "pc20-wiki.vercel.app",
+     "url": "https://pc20-wiki.vercel.app"
+    },
+    {
+     "label": "Source",
+     "url": "https://github.com/ChadFarrow/pc20-wiki"
+    }
+   ],
+   "last_activity": null,
+   "tagline": "A public reference for Podcasting 2.0.",
+   "blurb": "A public reference for Podcasting 2.0 covering the namespace, the payments and the plumbing underneath, published as a static site from an Obsidian vault.",
+   "maintainers": [
+    {
+     "name": "ChadF",
+     "npub": "npub177fz5zkm87jdmf0we2nz7mm7uc2e7l64uzqrv6rvdrsg8qkrg7yqx0aaq7",
+     "picture": "https://podtards.com/5f9cbc7c25c4d1df2734e61678d5421964a20e92e136d49a56a695e30554cab9",
+     "github": "https://github.com/ChadFarrow"
+    }
+   ],
+   "highlights": []
   }
  ]
 }
