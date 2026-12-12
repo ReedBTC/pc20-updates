@@ -1,0 +1,696 @@
+{
+ "schema": 1,
+ "id": "2026-11-30",
+ "title": "Recent Updates",
+ "period_from": "2026-11-23",
+ "period_to": "2026-11-29",
+ "published_at": "2026-12-12T17:53:23Z",
+ "intro": "Public repository activity from November 23 to November 29, 2026.",
+ "updated_at": "2026-11-29",
+ "projects": [
+  {
+   "id": "helipad",
+   "name": "Helipad",
+   "accent": "#f0a24a",
+   "kind": "open",
+   "repo": "https://github.com/Podcastindex-org/helipad",
+   "site": null,
+   "links": [
+    {
+     "label": "Source",
+     "url": "https://github.com/Podcastindex-org/helipad"
+    }
+   ],
+   "last_activity": "2026-11-28",
+   "tagline": "Boostagram viewer for a podcaster's Lightning node.",
+   "blurb": "A self-hosted web app that runs beside a podcaster's Lightning node, shows the boostagrams the show receives, and can boost back in reply. Developed under the Podcast Index organization.",
+   "maintainers": [
+    {
+     "name": "Eric P",
+     "npub": "npub1gfh3zdy07r37mgk4hyr0njmajapswk4ct6anc9w407uqkn39aslqqkalqc",
+     "github": "https://github.com/ericpp",
+     "picture": "https://avatars.githubusercontent.com/u/16781?v=4"
+    }
+   ],
+   "highlights": [
+    {
+     "text": "A Content Security Policy that blocks inline scripts, an update to Bootstrap 5 and jQuery 4, and Font Awesome removed.",
+     "links": [
+      {
+       "label": "be4929c",
+       "url": "https://github.com/Podcastindex-org/helipad/commit/be4929cd24ad522f0b7ee523ecf2fd3a837b7182"
+      },
+      {
+       "label": "020406d",
+       "url": "https://github.com/Podcastindex-org/helipad/commit/020406d8000ccc0fa89e5500b8677d72bfc4d431"
+      },
+      {
+       "label": "954af27",
+       "url": "https://github.com/Podcastindex-org/helipad/commit/954af27607b1291af1950d0a832324c717678413"
+      }
+     ]
+    },
+    {
+     "text": "The trigger podcast filter suggests the podcasts from received and sent boosts.",
+     "links": [
+      {
+       "label": "64ba716",
+       "url": "https://github.com/Podcastindex-org/helipad/commit/64ba71697630063e0e332ad271b7c2549d2d65a2"
+      }
+     ]
+    },
+    {
+     "text": "Invoices backfilled at startup no longer play trigger sounds; webhooks still fire, including during payment catch-up.",
+     "links": [
+      {
+       "label": "2beaf88",
+       "url": "https://github.com/Podcastindex-org/helipad/commit/2beaf882f60d23c7cecf7c34a58b9e788fb48969"
+      },
+      {
+       "label": "e0d2e63",
+       "url": "https://github.com/Podcastindex-org/helipad/commit/e0d2e63e7953c13e94d50ce5d36b40d551cecb86"
+      }
+     ]
+    },
+    {
+     "text": "The app icon list adds podtunes and Pod Monster and replaces dead links.",
+     "links": [
+      {
+       "label": "458c59d",
+       "url": "https://github.com/Podcastindex-org/helipad/commit/458c59da7c9a9eb30e9bad79c0b94a13b61926c6"
+      }
+     ]
+    },
+    {
+     "text": "Fixes: live boosts from other podcasts no longer appear while a filter is set, and the report settings podcast list loads again.",
+     "links": [
+      {
+       "label": "a3342df",
+       "url": "https://github.com/Podcastindex-org/helipad/commit/a3342df1eefdd0aa106bfb6f3305a1b6227c397a"
+      },
+      {
+       "label": "3436319",
+       "url": "https://github.com/Podcastindex-org/helipad/commit/3436319c324e18e4b8d62f7c76f2e2d79ad1d0ab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "podverse",
+   "name": "Podverse",
+   "accent": "#6fa8ff",
+   "kind": "open",
+   "repo": "https://github.com/podverse/podverse",
+   "site": "https://podverse.fm",
+   "links": [
+    {
+     "label": "podverse.fm",
+     "url": "https://podverse.fm"
+    },
+    {
+     "label": "podverse/podverse",
+     "url": "https://github.com/podverse/podverse"
+    },
+    {
+     "label": "podverse/metaboost",
+     "url": "https://github.com/podverse/metaboost"
+    },
+    {
+     "label": "podverse/podverse-api",
+     "url": "https://github.com/podverse/podverse-api"
+    },
+    {
+     "label": "podverse/podverse-rn",
+     "url": "https://github.com/podverse/podverse-rn"
+    }
+   ],
+   "last_activity": "2026-11-29",
+   "tagline": "Open-source podcast app for iOS, Android and the web.",
+   "blurb": "An open-source podcast app for iOS, Android and the web, with Podcasting 2.0 features including boosts, chapters, transcripts and clips. Version 5 is built in a single monorepo, alongside MetaBoost, a service that collects and displays boost messages for feeds using the value tag.",
+   "maintainers": [
+    {
+     "name": "Mitch Downey",
+     "github": "https://github.com/mitchdowney",
+     "picture": "https://avatars.githubusercontent.com/u/2262919?v=4"
+    }
+   ],
+   "highlights": [
+    {
+     "text": "People can be followed: Subscribed and Home list followed people, playlists and users, and a followed person appearing on an item sends a notification.",
+     "links": [
+      {
+       "label": "6d98d5a",
+       "url": "https://github.com/podverse/podverse/commit/6d98d5a27123678e5baba5144459a7c944192c99"
+      }
+     ]
+    },
+    {
+     "text": "Two-factor sign-in, with security hardening of cookie-authenticated requests and outbound fetches.",
+     "links": [
+      {
+       "label": "7644373",
+       "url": "https://github.com/podverse/podverse/commit/76443737d55d1c5967d967d45a29003809a70cb0"
+      },
+      {
+       "label": "bd35f2f",
+       "url": "https://github.com/podverse/podverse/commit/bd35f2fd0e7eecb1eed5156e500fa82194c10782"
+      },
+      {
+       "label": "71a49cc",
+       "url": "https://github.com/podverse/podverse/commit/71a49cc81b4ad7f2d2df81fbc808afd0853ec845"
+      }
+     ]
+    },
+    {
+     "text": "Add by RSS: episodes and tracks appear in History and resume from the saved position, and their cast and appearances are shown.",
+     "links": [
+      {
+       "label": "469cf67",
+       "url": "https://github.com/podverse/podverse/commit/469cf675ca8a78056c4c42cc5c487bd19df36675"
+      },
+      {
+       "label": "c89a3ff",
+       "url": "https://github.com/podverse/podverse/commit/c89a3ff6bbb9b183e50ff1f29b8b53cf4b4c39ec"
+      }
+     ]
+    },
+    {
+     "text": "Instance operators can turn off Music or Add by RSS and limit the catalog to a Podcast Index allowlist.",
+     "links": [
+      {
+       "label": "ab808af",
+       "url": "https://github.com/podverse/podverse/commit/ab808af376b66f33dd6841988ddb8364683085df"
+      },
+      {
+       "label": "6beeab6",
+       "url": "https://github.com/podverse/podverse/commit/6beeab6b795e670460d332429e7c3a05b3aa27dd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boostmebitch",
+   "name": "BoostMeBitch / BoostMeBuddy",
+   "accent": "#ff6b8a",
+   "kind": "open",
+   "repo": "https://github.com/ChadFarrow/boostmebitch",
+   "site": "https://boostmebitch.com",
+   "links": [
+    {
+     "label": "boostmebitch.com",
+     "url": "https://boostmebitch.com"
+    },
+    {
+     "label": "Source",
+     "url": "https://github.com/ChadFarrow/boostmebitch"
+    },
+    {
+     "label": "boostmebuddy.com",
+     "url": "https://boostmebuddy.com"
+    }
+   ],
+   "last_activity": "2026-11-29",
+   "tagline": "Play and boost Podcasting 2.0 shows and Nostr live streams.",
+   "blurb": "A web app for searching, playing and boosting Podcasting 2.0 shows and Nostr live streams over Lightning, with favorites, mutes and follows synced through Nostr. The same code runs two sites: BoostMeBitch and the family-friendly BoostMeBuddy.",
+   "maintainers": [
+    {
+     "name": "ChadF",
+     "npub": "npub177fz5zkm87jdmf0we2nz7mm7uc2e7l64uzqrv6rvdrsg8qkrg7yqx0aaq7",
+     "picture": "https://podtards.com/5f9cbc7c25c4d1df2734e61678d5421964a20e92e136d49a56a695e30554cab9",
+     "github": "https://github.com/ChadFarrow"
+    }
+   ],
+   "highlights": [
+    {
+     "text": "IRC chat beside opted-in RSS live streams, out of beta.",
+     "links": [
+      {
+       "label": "4985839",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/49858393f54c27aaf199121ad5fa459f762aaf65"
+      }
+     ]
+    },
+    {
+     "text": "Live: known live shows are checked every 15 minutes, favorites lead each list, and RSS live shows offer a video switch.",
+     "links": [
+      {
+       "label": "adb4605",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/adb46051bdeba9104f54b8e6c230a6a5ae9b70b6"
+      },
+      {
+       "label": "c247bd3",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/c247bd3bbed9fc0f03a89e8968e4c766e8fef44b"
+      },
+      {
+       "label": "ce9b087",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/ce9b0879fe281a41d2a740cb11a00f01dd6ba4e5"
+      }
+     ]
+    },
+    {
+     "text": "Player: song lyrics from podcast:transcript, a Video option for Podcast Index episodes, and a mark showing whether an item plays from a download.",
+     "links": [
+      {
+       "label": "e2242ca",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/e2242ca61a3aa082de95b549583cda5f49d6462e"
+      },
+      {
+       "label": "cd940d3",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/cd940d368a78aee8de14acf48e367d6d7a36fe30"
+      },
+      {
+       "label": "60598d2",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/60598d2a35cfd992ef52208e4fbc81e8e3944679"
+      }
+     ]
+    },
+    {
+     "text": "Likely spam replies are hidden by default, with a switch in the menu; NIP-51 word mutes now apply.",
+     "links": [
+      {
+       "label": "fd50f10",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/fd50f103559a482ed115af50e66f5ea6a2e18e88"
+      },
+      {
+       "label": "e09f98c",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/e09f98cab38cf9e0eaae0a13c275a1ab7e3efc64"
+      }
+     ]
+    },
+    {
+     "text": "Playlists: every playlist can be favorited, every row shows its track count, and a playlist boost note links the playlist page.",
+     "links": [
+      {
+       "label": "ab65785",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/ab657856524c2f1d9dcee54b5729b9f2fd191388"
+      },
+      {
+       "label": "5303f8a",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/5303f8a9577d7cde21f1a3b1a9a49341c0778d5d"
+      },
+      {
+       "label": "5b1f5b2",
+       "url": "https://github.com/ChadFarrow/boostmebitch/commit/5b1f5b20a91c6fc76cc5e1f132b2d2e74b3f0485"
+      }
+     ]
+    }
+   ],
+   "apps": [
+    {
+     "name": "BoostMeBitch",
+     "tagline": "Play and boost Podcasting 2.0 shows and Nostr live streams.",
+     "blurb": "A web app for searching, playing and boosting Podcasting 2.0 shows and Nostr live streams over Lightning, with favorites, mutes and follows synced through Nostr. Its Android build ships from GitHub releases.",
+     "links": [
+      {
+       "label": "boostmebitch.com",
+       "url": "https://boostmebitch.com"
+      },
+      {
+       "label": "Source",
+       "url": "https://github.com/ChadFarrow/boostmebitch"
+      }
+     ]
+    },
+    {
+     "name": "BoostMeBuddy",
+     "tagline": "The family-friendly edition of BoostMeBitch.",
+     "blurb": "The same app under a family-friendly name, built from the same code as BoostMeBitch. Its Android build is listed on Zapstore, the Nostr-native app store.",
+     "links": [
+      {
+       "label": "boostmebuddy.com",
+       "url": "https://boostmebuddy.com"
+      },
+      {
+       "label": "Source",
+       "url": "https://github.com/ChadFarrow/boostmebitch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stablekraft",
+   "name": "StableKraft",
+   "accent": "#b48cff",
+   "kind": "open",
+   "repo": "https://github.com/ChadFarrow/stablekraft-app",
+   "site": "https://stablekraft.app",
+   "links": [
+    {
+     "label": "stablekraft.app",
+     "url": "https://stablekraft.app"
+    },
+    {
+     "label": "Source",
+     "url": "https://github.com/ChadFarrow/stablekraft-app"
+    }
+   ],
+   "last_activity": "2026-11-29",
+   "tagline": "Value4Value music streaming with Nostr sign-in.",
+   "blurb": "A music app that collects Value4Value releases from Podcasting 2.0 feeds, with album browsing, curated playlists, offline downloads, Lightning payments direct to artists, and Nostr sign-in. Also available for Android through Zapstore.",
+   "maintainers": [
+    {
+     "name": "ChadF",
+     "npub": "npub177fz5zkm87jdmf0we2nz7mm7uc2e7l64uzqrv6rvdrsg8qkrg7yqx0aaq7",
+     "picture": "https://podtards.com/5f9cbc7c25c4d1df2734e61678d5421964a20e92e136d49a56a695e30554cab9",
+     "github": "https://github.com/ChadFarrow"
+    }
+   ],
+   "highlights": [
+    {
+     "text": "StableKraft v1.5.0 for Android, rebuilt on Capacitor 8.6.2 for a critical security fix.",
+     "links": [
+      {
+       "label": "v1.5.0",
+       "url": "https://github.com/ChadFarrow/stablekraft-app/releases/tag/v1.5.0"
+      },
+      {
+       "label": "73d5a6f",
+       "url": "https://github.com/ChadFarrow/stablekraft-app/commit/73d5a6f119ef3e58f67835638ef8a6eb5997f9ff"
+      }
+     ]
+    },
+    {
+     "text": "Homegrown Hits Hitsgiving playlists for 2024, 2025 and 2026.",
+     "links": [
+      {
+       "label": "440c187",
+       "url": "https://github.com/ChadFarrow/stablekraft-app/commit/440c187b9045c51f0831bde362d43d35639930ed"
+      },
+      {
+       "label": "bb22d7e",
+       "url": "https://github.com/ChadFarrow/stablekraft-app/commit/bb22d7e0a3bf6dbaa2f80f74465204561b98acba"
+      }
+     ]
+    },
+    {
+     "text": "Security: feed fetches refuse private addresses and are capped in time and size, and scripts no longer carry a hardcoded Podcast Index key.",
+     "links": [
+      {
+       "label": "471006a",
+       "url": "https://github.com/ChadFarrow/stablekraft-app/commit/471006ab337e97d385115b156331f2ad55e32fdb"
+      },
+      {
+       "label": "e80533a",
+       "url": "https://github.com/ChadFarrow/stablekraft-app/commit/e80533afe5b230b3501e678778f8070daf317380"
+      }
+     ]
+    },
+    {
+     "text": "Maintenance: one User-Agent for every request, and a review gate that CI runs.",
+     "links": [
+      {
+       "label": "f92bfcd",
+       "url": "https://github.com/ChadFarrow/stablekraft-app/commit/f92bfcd68980450ca74fa1d294a486b586a5e77c"
+      },
+      {
+       "label": "07fbc79",
+       "url": "https://github.com/ChadFarrow/stablekraft-app/commit/07fbc79bf4a236321a74025d3ed9a7e9af8d509b"
+      }
+     ]
+    },
+    {
+     "text": "A music playlist for The OnlyBoosts Social Hour, alongside the other show playlists.",
+     "links": [
+      {
+       "label": "826bc61",
+       "url": "https://github.com/ChadFarrow/stablekraft-app/commit/826bc61200253dd8a7eb5d788c6ecd4e7ee14e32"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "msp",
+   "name": "Music Side Project",
+   "accent": "#4fd1a5",
+   "kind": "open",
+   "repo": "https://github.com/ChadFarrow/MSP-2.0",
+   "site": "https://musicsideproject.com",
+   "links": [
+    {
+     "label": "musicsideproject.com",
+     "url": "https://musicsideproject.com"
+    },
+    {
+     "label": "ChadFarrow/MSP-2.0",
+     "url": "https://github.com/ChadFarrow/MSP-2.0"
+    },
+    {
+     "label": "ChadFarrow/MSP-2.0-Desktop-App",
+     "url": "https://github.com/ChadFarrow/MSP-2.0-Desktop-App"
+    }
+   ],
+   "last_activity": "2026-11-29",
+   "tagline": "Editor for Podcasting 2.0 music album feeds.",
+   "blurb": "Music Side Project Studio, a web and desktop editor for building Podcasting 2.0 music album feeds, video feeds and publisher catalogs, with Value4Value payment splits.",
+   "maintainers": [
+    {
+     "name": "ChadF",
+     "npub": "npub177fz5zkm87jdmf0we2nz7mm7uc2e7l64uzqrv6rvdrsg8qkrg7yqx0aaq7",
+     "picture": "https://podtards.com/5f9cbc7c25c4d1df2734e61678d5421964a20e92e136d49a56a695e30554cab9",
+     "github": "https://github.com/ChadFarrow"
+    }
+   ],
+   "highlights": [
+    {
+     "text": "One desktop release, v0.1.128.",
+     "links": [
+      {
+       "label": "v0.1.128",
+       "url": "https://github.com/ChadFarrow/MSP-2.0-Desktop-App/releases/tag/v0.1.128"
+      }
+     ]
+    },
+    {
+     "text": "Publisher catalogs: each row keeps its own medium, with a picker, and a row with no feed GUID blocks Save.",
+     "links": [
+      {
+       "label": "f937d48",
+       "url": "https://github.com/ChadFarrow/MSP-2.0-Desktop-App/commit/f937d4836877b48463ba589d0a2f4b2d1069d1cd"
+      }
+     ]
+    },
+    {
+     "text": "Blossom saves give a stable feed URL on musicsideproject.com, whatever host the editor runs on.",
+     "links": [
+      {
+       "label": "7a45749",
+       "url": "https://github.com/ChadFarrow/MSP-2.0-Desktop-App/commit/7a45749084de2532e36f11df71c6650dfe88f3a8"
+      }
+     ]
+    },
+    {
+     "text": "Maintenance: one User-Agent for every request, a review gate for both repositories, and a plan for an nsite gateway for Blossom-hosted feeds.",
+     "links": [
+      {
+       "label": "06330cb",
+       "url": "https://github.com/ChadFarrow/MSP-2.0-Desktop-App/commit/06330cb10ca3ed6558579c93ed8c6fdc2c9c5c0d"
+      },
+      {
+       "label": "3c66fd1",
+       "url": "https://github.com/ChadFarrow/MSP-2.0-Desktop-App/commit/3c66fd1391dd6a9a914c41f3f0e8af722b11f9c6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onlyboosts",
+   "name": "OnlyBoosts",
+   "accent": "#3cc8e8",
+   "kind": "open",
+   "repo": "https://github.com/ReedBTC/onlyboosts",
+   "site": "https://onlyboosts.social",
+   "links": [
+    {
+     "label": "onlyboosts.social",
+     "url": "https://onlyboosts.social"
+    },
+    {
+     "label": "Source",
+     "url": "https://github.com/ReedBTC/onlyboosts"
+    }
+   ],
+   "last_activity": "2026-11-29",
+   "tagline": "A Nostr client of only Podcasting 2.0 boosts.",
+   "blurb": "A Nostr client that shows only Podcasting 2.0 boosts, with weekly charts, show and episode pages, and boosting from the site.",
+   "maintainers": [
+    {
+     "name": "Reed",
+     "npub": "npub1xgyjasdztryl9sg6nfdm2wcj0j3qjs03sq7a0an32pg0lr5l6yaqxhgu7s",
+     "picture": "https://i.nostr.build/Moe4.gif",
+     "github": "https://github.com/ReedBTC"
+    }
+   ],
+   "highlights": [
+    {
+     "text": "Sign-up: a new Nostr account can be created on the site, backed up, and logged back into with the backup.",
+     "links": [
+      {
+       "label": "09b1267",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/09b1267f2447283916239d5dbdea05a9bc578b11"
+      },
+      {
+       "label": "ce462f3",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/ce462f3c8014929fdc1c9426f2684bf2e487a898"
+      },
+      {
+       "label": "d876e5c",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/d876e5cc252e0f69d46b0f1b99c76f16be418577"
+      }
+     ]
+    },
+    {
+     "text": "A starter wallet: the same Spark wallet as on Boost Me Bitch, offered in a new wallet step of onboarding.",
+     "links": [
+      {
+       "label": "f874f44",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/f874f4415330defb592942ee95ceb5959a57088c"
+      },
+      {
+       "label": "e64d64b",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/e64d64b4f72792aa2c5114e9a1ebfa7541b07cab"
+      },
+      {
+       "label": "7ce43c7",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/7ce43c7e4c9d808bda46bfa93442f8525a75a87b"
+      }
+     ]
+    },
+    {
+     "text": "A new episode player with chapter and song marks on the seek line, songs in the chapters list, and previous and next chapter.",
+     "links": [
+      {
+       "label": "9abc9fe",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/9abc9feaa2f301dbf271f636a6c97d8b11adc0c8"
+      },
+      {
+       "label": "66d706f",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/66d706f1d09eaa0c87185fed4e614c5ddf19603e"
+      },
+      {
+       "label": "65aecb8",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/65aecb82caab02e97bc68842bd116d96549686a7"
+      }
+     ]
+    },
+    {
+     "text": "Song boosts: each song has a Boost button, a boost during a song pays the song and the show, and it counts for both.",
+     "links": [
+      {
+       "label": "6aff4a7",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/6aff4a73c457c3ee8357533e3704ec78d9476855"
+      },
+      {
+       "label": "574cff9",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/574cff9279d12c7f4fbb01d7b5dc59abad0995f7"
+      },
+      {
+       "label": "b1c0feb",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/b1c0febc034fb81ed3634e601e102e737a30af98"
+      }
+     ]
+    },
+    {
+     "text": "The homepage opens on the three weekly charts, which change over on Tuesday at 08:00 Eastern, and the full charts lead the navigation.",
+     "links": [
+      {
+       "label": "e8065f9",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/e8065f99731be6c9de6e7ce2d5933765103c37f6"
+      },
+      {
+       "label": "0134c65",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/0134c650bb6e1fff4381681236a5d51e504ab212"
+      },
+      {
+       "label": "b93e477",
+       "url": "https://github.com/ReedBTC/onlyboosts/commit/b93e4776c2244c408fac90b7f501d005da86860a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "localbitcoiners",
+   "name": "Local Bitcoiners",
+   "accent": "#f2c94c",
+   "kind": "open",
+   "repo": "https://github.com/ReedBTC/localbitcoiners",
+   "site": "https://localbitcoiners.com",
+   "links": [
+    {
+     "label": "localbitcoiners.com",
+     "url": "https://localbitcoiners.com"
+    },
+    {
+     "label": "Source",
+     "url": "https://github.com/ReedBTC/localbitcoiners"
+    }
+   ],
+   "last_activity": "2026-11-29",
+   "tagline": "Podcast site with a boost wall and boost bot.",
+   "blurb": "The website of the Local Bitcoiners Podcast, with a boost wall, boosting from the site, and a bot that posts every boost to Nostr.",
+   "maintainers": [
+    {
+     "name": "Reed",
+     "npub": "npub1xgyjasdztryl9sg6nfdm2wcj0j3qjs03sq7a0an32pg0lr5l6yaqxhgu7s",
+     "picture": "https://i.nostr.build/Moe4.gif",
+     "github": "https://github.com/ReedBTC"
+    }
+   ],
+   "highlights": [
+    {
+     "text": "Voice boosts: show and episode boosts can carry a recorded voice message of up to three minutes.",
+     "links": [
+      {
+       "label": "1583f8d",
+       "url": "https://github.com/ReedBTC/localbitcoiners/commit/1583f8d3acfd4857c75fbde4936b41db11390556"
+      }
+     ]
+    },
+    {
+     "text": "Each episode's own cover art shows on episode cards, episode pages and link previews.",
+     "links": [
+      {
+       "label": "737f1a0",
+       "url": "https://github.com/ReedBTC/localbitcoiners/commit/737f1a0db341baef690bcd1915cdbf70995ac69e"
+      }
+     ]
+    },
+    {
+     "text": "The show feed moved from Fountain to Podhome; the site and bots follow it, and boost notes link the site's episode pages.",
+     "links": [
+      {
+       "label": "76ea6ef",
+       "url": "https://github.com/ReedBTC/localbitcoiners/commit/76ea6ef04c0af5720fd480d79b1ce77005bfc7c3"
+      },
+      {
+       "label": "0e0c88f",
+       "url": "https://github.com/ReedBTC/localbitcoiners/commit/0e0c88fd5043810462fd748730239a453c268535"
+      },
+      {
+       "label": "44c659b",
+       "url": "https://github.com/ReedBTC/localbitcoiners/commit/44c659bbf802ecb89cc3a5ebce1bd0c731827309"
+      }
+     ]
+    },
+    {
+     "text": "Fixes to the sats log: an incomplete Alby Hub read no longer writes zeros, and early website boosts get their episode's real id.",
+     "links": [
+      {
+       "label": "57e0f4c",
+       "url": "https://github.com/ReedBTC/localbitcoiners/commit/57e0f4c3cfdce3b785a78265d98b666f9f0898f4"
+      },
+      {
+       "label": "c6d8355",
+       "url": "https://github.com/ReedBTC/localbitcoiners/commit/c6d83550b72e5b425d9b5fdbb483aaf0c5433cac"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
